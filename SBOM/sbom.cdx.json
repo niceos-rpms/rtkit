@@ -1,0 +1,370 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://git.0pointer.net/rtkit.git/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-3.0-or-later AND MIT"
+          }
+        }
+      ],
+      "name": "rtkit",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "rtkit"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.11-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "659d4471bede516dcc7c41e9cf58d20814a1aa9126b70db9d22f7dd8216a2111"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "3b1476b8ffcf822c5bb4bed8de9da4ca520ea55dfec038f85a03275fcf0e3e05"
+        }
+      ],
+      "purl": "pkg:rpm/rtkit@0.11-1",
+      "type": "library",
+      "version": "0.11-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "68859108cff6410901502b58365eb7607da37110a06b837762f771735f58acd0"
+        }
+      ],
+      "name": "rtkit-0.11.tar.xz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "http://0pointer.de/public/rtkit-0.11.tar.xz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "rtkit-0.11.tar.xz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "d143e031667a5606cc9fb24b4f8a62c213fff337114589faf407d4e05c124546"
+        }
+      ],
+      "name": "rtkit.sysusers",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "1"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/rtkit/raw/rawhide/f/rtkit.sysusers"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "rtkit.sysusers"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "31cb4fee51ad8e400f04716e478f76fa05962bedd06735f7756f3f1991b1f3b2"
+        }
+      ],
+      "name": "rtkit-mq_getattr.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": ""
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/rtkit/raw/rawhide/f/rtkit-mq_getattr.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "rtkit-mq_getattr.patch"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "50dd1740add5896cad7fbcfc7d825599c9c66054e46449d6a81041988eb707e7"
+        }
+      ],
+      "name": "0001-SECURITY-Pass-uid-of-caller-to-polkit.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": ""
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/rtkit/raw/rawhide/f/0001-SECURITY-Pass-uid-of-caller-to-polkit.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "0001-SECURITY-Pass-uid-of-caller-to-polkit.patch"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "45049882dcfc7f6f0e29e1c720ff2cada6141f6df821721532f1570e06c21a65"
+        }
+      ],
+      "name": "rtkit-controlgroup.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": ""
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/rtkit/raw/rawhide/f/rtkit-controlgroup.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "rtkit-controlgroup.patch"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "58edbdbc3af65a47f89591c74a1efc79c385c3e4c15b6d638f6ba0e66090e921"
+        }
+      ],
+      "name": "format-security.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": ""
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/rtkit/raw/rawhide/f/format-security.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "format-security.patch"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "605b7e46de6f48d11ff76444279641c224bd94b1f87dc19c3c6de20ecb3fd005"
+        }
+      ],
+      "name": "0001-Fix-borked-error-check.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": ""
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/rtkit/raw/rawhide/f/0001-Fix-borked-error-check.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "0001-Fix-borked-error-check.patch"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "8137eb7ff694ca3baff878094f841124dbbaf6c15e353d1ac0a13b2373fcbbcc"
+        }
+      ],
+      "name": "0001-systemd-update-sd-daemon.-ch.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": ""
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/rtkit/raw/rawhide/f/0001-systemd-update-sd-daemon.-ch.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "0001-systemd-update-sd-daemon.-ch.patch"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "be3f5dd18475252bff54c9c0758c1c4849f495791f528ad9c2fbc4789d5a88f7"
+        }
+      ],
+      "name": "0002-Remove-bundled-copy-of-sd-daemon.-ch.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": ""
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/rtkit/raw/rawhide/f/0002-Remove-bundled-copy-of-sd-daemon.-ch.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "0002-Remove-bundled-copy-of-sd-daemon.-ch.patch"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "76bcf358e69db0a779cbc1edba42f74658814c128be6fe1b6f69ba41b96e22b0"
+        }
+      ],
+      "name": "remove-debug-messages.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": ""
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/rtkit/raw/rawhide/f/remove-debug-messages.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "remove-debug-messages.patch"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://git.0pointer.net/rtkit.git/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-3.0-or-later AND MIT"
+          }
+        }
+      ],
+      "name": "rtkit",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "rtkit"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.11-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "659d4471bede516dcc7c41e9cf58d20814a1aa9126b70db9d22f7dd8216a2111"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "3b1476b8ffcf822c5bb4bed8de9da4ca520ea55dfec038f85a03275fcf0e3e05"
+        }
+      ],
+      "purl": "pkg:rpm/rtkit@0.11-1",
+      "type": "library",
+      "version": "0.11-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

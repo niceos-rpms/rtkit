@@ -1,0 +1,72 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "rtkit",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "0.11-1",
+        "old": "0.11-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "rtkit",
+        "old": "rtkit"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "0.11",
+        "old": "0.11"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 10,
+      "old_total": 10,
+      "removed": [],
+      "unchanged": [
+        "0001-Fix-borked-error-check.patch",
+        "0001-SECURITY-Pass-uid-of-caller-to-polkit.patch",
+        "0001-systemd-update-sd-daemon.-ch.patch",
+        "0002-Remove-bundled-copy-of-sd-daemon.-ch.patch",
+        "format-security.patch",
+        "remove-debug-messages.patch",
+        "rtkit-0.11.tar.xz",
+        "rtkit-controlgroup.patch",
+        "rtkit-mq_getattr.patch",
+        "rtkit.sysusers"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "659d4471bede516dcc7c41e9cf58d20814a1aa9126b70db9d22f7dd8216a2111",
+      "exists_in_core": true,
+      "new_sha256": "659d4471bede516dcc7c41e9cf58d20814a1aa9126b70db9d22f7dd8216a2111",
+      "old_lock_sha256": "659d4471bede516dcc7c41e9cf58d20814a1aa9126b70db9d22f7dd8216a2111"
+    },
+    "spec_file": "rtkit.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "rtkit",
+  "run_id": "20260427T175349Z"
+}

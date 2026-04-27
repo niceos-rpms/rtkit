@@ -1,0 +1,216 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:rtkit:rtkit:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "autoconf",
+      "automake",
+      "dbus-devel >= 1.2",
+      "libcap-devel",
+      "libtool",
+      "make",
+      "polkit-devel",
+      "systemd-devel",
+      "systemd-rpm-macros"
+    ],
+    "Requires": [
+      "dbus",
+      "polkit"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/rtkit@0.11-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "3b1476b8ffcf822c5bb4bed8de9da4ca520ea55dfec038f85a03275fcf0e3e05",
+  "metadata_format": 2,
+  "package_dir": "rtkit",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/rtkit.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "rtkit-0.11.tar.xz",
+        "gost12": "95098015295074da0692fee4ff2faef2e8a0e98ad89765e27ea8f82ef88f3e8d",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "rtkit-0.11.tar.xz",
+        "remote_url": "http://0pointer.de/public/rtkit-0.11.tar.xz",
+        "sha256": "68859108cff6410901502b58365eb7607da37110a06b837762f771735f58acd0",
+        "size": 126748,
+        "token": "http://0pointer.de/public/rtkit-0.11.tar.xz",
+        "wanted": "rtkit-0.11.tar.xz"
+      },
+      {
+        "dst_name": "rtkit.sysusers",
+        "gost12": "0c1b75b7ed3b602b633c8ab8f0266f1788dd7b407d42a92b1a3be2d69e77f55c",
+        "index": 1,
+        "kind": "Source",
+        "pool_path": "rtkit.sysusers",
+        "remote_url": "https://src.fedoraproject.org/rpms/rtkit/raw/rawhide/f/rtkit.sysusers",
+        "sha256": "d143e031667a5606cc9fb24b4f8a62c213fff337114589faf407d4e05c124546",
+        "size": 110,
+        "token": "https://src.fedoraproject.org/rpms/rtkit/raw/rawhide/f/rtkit.sysusers",
+        "wanted": "rtkit.sysusers"
+      },
+      {
+        "dst_name": "rtkit-mq_getattr.patch",
+        "gost12": "2dcf6b7f05a23f416e3a659f686b78131afca9b93f6d5769af53e912c31eb6c4",
+        "index": null,
+        "kind": "Patch",
+        "pool_path": "rtkit-mq_getattr.patch",
+        "remote_url": "https://src.fedoraproject.org/rpms/rtkit/raw/rawhide/f/rtkit-mq_getattr.patch",
+        "sha256": "31cb4fee51ad8e400f04716e478f76fa05962bedd06735f7756f3f1991b1f3b2",
+        "size": 337,
+        "token": "https://src.fedoraproject.org/rpms/rtkit/raw/rawhide/f/rtkit-mq_getattr.patch",
+        "wanted": "rtkit-mq_getattr.patch"
+      },
+      {
+        "dst_name": "0001-SECURITY-Pass-uid-of-caller-to-polkit.patch",
+        "gost12": "f629ad26148bc1bf470d8e05fc90874109154884892eee746b627317ee696b0d",
+        "index": null,
+        "kind": "Patch",
+        "pool_path": "0001-SECURITY-Pass-uid-of-caller-to-polkit.patch",
+        "remote_url": "https://src.fedoraproject.org/rpms/rtkit/raw/rawhide/f/0001-SECURITY-Pass-uid-of-caller-to-polkit.patch",
+        "sha256": "50dd1740add5896cad7fbcfc7d825599c9c66054e46449d6a81041988eb707e7",
+        "size": 2237,
+        "token": "https://src.fedoraproject.org/rpms/rtkit/raw/rawhide/f/0001-SECURITY-Pass-uid-of-caller-to-polkit.patch",
+        "wanted": "0001-SECURITY-Pass-uid-of-caller-to-polkit.patch"
+      },
+      {
+        "dst_name": "rtkit-controlgroup.patch",
+        "gost12": "012f94bc019d919e7ae89d75f8c735fe30fb498d6ab8bdff31f90ebd7795c539",
+        "index": null,
+        "kind": "Patch",
+        "pool_path": "rtkit-controlgroup.patch",
+        "remote_url": "https://src.fedoraproject.org/rpms/rtkit/raw/rawhide/f/rtkit-controlgroup.patch",
+        "sha256": "45049882dcfc7f6f0e29e1c720ff2cada6141f6df821721532f1570e06c21a65",
+        "size": 528,
+        "token": "https://src.fedoraproject.org/rpms/rtkit/raw/rawhide/f/rtkit-controlgroup.patch",
+        "wanted": "rtkit-controlgroup.patch"
+      },
+      {
+        "dst_name": "format-security.patch",
+        "gost12": "d43ac723edcdd20ac8116bd3c6e11052bcb794a628a4f15dc9de42b09adc4458",
+        "index": null,
+        "kind": "Patch",
+        "pool_path": "format-security.patch",
+        "remote_url": "https://src.fedoraproject.org/rpms/rtkit/raw/rawhide/f/format-security.patch",
+        "sha256": "58edbdbc3af65a47f89591c74a1efc79c385c3e4c15b6d638f6ba0e66090e921",
+        "size": 482,
+        "token": "https://src.fedoraproject.org/rpms/rtkit/raw/rawhide/f/format-security.patch",
+        "wanted": "format-security.patch"
+      },
+      {
+        "dst_name": "0001-Fix-borked-error-check.patch",
+        "gost12": "298f4d751c6a2edc1c45ba150575d0234d2666e7760d48a2963340580aabbc37",
+        "index": null,
+        "kind": "Patch",
+        "pool_path": "0001-Fix-borked-error-check.patch",
+        "remote_url": "https://src.fedoraproject.org/rpms/rtkit/raw/rawhide/f/0001-Fix-borked-error-check.patch",
+        "sha256": "605b7e46de6f48d11ff76444279641c224bd94b1f87dc19c3c6de20ecb3fd005",
+        "size": 1005,
+        "token": "https://src.fedoraproject.org/rpms/rtkit/raw/rawhide/f/0001-Fix-borked-error-check.patch",
+        "wanted": "0001-Fix-borked-error-check.patch"
+      },
+      {
+        "dst_name": "0001-systemd-update-sd-daemon.-ch.patch",
+        "gost12": "16b3c825d83fa9cdfd487b35d6fa40c0fc17d62e41458f8c81f81049ebf38c16",
+        "index": null,
+        "kind": "Patch",
+        "pool_path": "0001-systemd-update-sd-daemon.-ch.patch",
+        "remote_url": "https://src.fedoraproject.org/rpms/rtkit/raw/rawhide/f/0001-systemd-update-sd-daemon.-ch.patch",
+        "sha256": "8137eb7ff694ca3baff878094f841124dbbaf6c15e353d1ac0a13b2373fcbbcc",
+        "size": 9422,
+        "token": "https://src.fedoraproject.org/rpms/rtkit/raw/rawhide/f/0001-systemd-update-sd-daemon.-ch.patch",
+        "wanted": "0001-systemd-update-sd-daemon.-ch.patch"
+      },
+      {
+        "dst_name": "0002-Remove-bundled-copy-of-sd-daemon.-ch.patch",
+        "gost12": "51195362a8717d75cbf848373115297e78025cd0d3499818b23c1bf4b751bc05",
+        "index": null,
+        "kind": "Patch",
+        "pool_path": "0002-Remove-bundled-copy-of-sd-daemon.-ch.patch",
+        "remote_url": "https://src.fedoraproject.org/rpms/rtkit/raw/rawhide/f/0002-Remove-bundled-copy-of-sd-daemon.-ch.patch",
+        "sha256": "be3f5dd18475252bff54c9c0758c1c4849f495791f528ad9c2fbc4789d5a88f7",
+        "size": 27669,
+        "token": "https://src.fedoraproject.org/rpms/rtkit/raw/rawhide/f/0002-Remove-bundled-copy-of-sd-daemon.-ch.patch",
+        "wanted": "0002-Remove-bundled-copy-of-sd-daemon.-ch.patch"
+      },
+      {
+        "dst_name": "remove-debug-messages.patch",
+        "gost12": "05b31b0dd826d17c4e4eedbc5d583275ca337cbdb7e6cafe841e3240281f4772",
+        "index": null,
+        "kind": "Patch",
+        "pool_path": "remove-debug-messages.patch",
+        "remote_url": "https://src.fedoraproject.org/rpms/rtkit/raw/rawhide/f/remove-debug-messages.patch",
+        "sha256": "76bcf358e69db0a779cbc1edba42f74658814c128be6fe1b6f69ba41b96e22b0",
+        "size": 829,
+        "token": "https://src.fedoraproject.org/rpms/rtkit/raw/rawhide/f/remove-debug-messages.patch",
+        "wanted": "remove-debug-messages.patch"
+      }
+    ],
+    "patches_total": 8,
+    "sources_total": 2,
+    "total": 10
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "0.11-1",
+    "gost12": "d28b442935fc98f91be145961e371bc66be603dd4cc48ef5769f03bad6ecad62",
+    "license": "GPL-3.0-or-later AND MIT",
+    "name_tag": "rtkit",
+    "preprocessed_sha256": "bf975ba436776bd27bdc07e5bd8ed118fd56e696ac8322fc3449b3624e6d6792",
+    "release": "1",
+    "sha256": "659d4471bede516dcc7c41e9cf58d20814a1aa9126b70db9d22f7dd8216a2111",
+    "summary": "Realtime Policy and Watchdog Daemon",
+    "url": "http://git.0pointer.net/rtkit.git/",
+    "version": "0.11"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "0pointer.de",
+      "git.0pointer.net",
+      "src.fedoraproject.org"
+    ]
+  }
+}
